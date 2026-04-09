@@ -1,5 +1,5 @@
 void main(List<String> arguments) {
-  exemplo5();
+  exemplo8();
 }
 
 void exemplo1() {
@@ -75,4 +75,49 @@ void exemplo5(){
     }
   }
   print(qtdAprovados);
+}
+
+void exemplo6(){
+  List alunos = ['Aline', 'Carlos']; // Cria lista com valores
+  alunos.add('Zé');
+  alunos.add('João');
+  alunos.add('Ana');
+  alunos.add('Fábio');
+  alunos.add('Fabiana');
+
+  // for in ou for each
+  for (var aluno in alunos) {
+    print(aluno); 
+  }
+}
+
+void exemplo7(){
+  List notas = [6.2, 7.3, 8.4, 9.5, 5.1, 4.0, 2.9];
+  // Imprima quantos alunos tiveram nota >= 6
+  int qtdAprovados = 0;
+  for (var nota in notas) {
+    if (nota >= 6){
+      qtdAprovados++;
+    }
+  }
+  print(qtdAprovados);
+}
+
+void exemplo8(){
+  List alunos = ['Aline', 'Carlos']; // Cria lista com valores
+  alunos.add('Zé');
+  alunos.add('João');
+  alunos.add('Ana');
+  alunos.add('Fábio');
+  alunos.add('Fabiana');
+
+  // Dado um nome, imprima qts alunos estão na frente dele
+  // exemplo: nome = Ana
+  // 2 alunos (Fábio e Fabiana)
+  String nome = "Ana";
+  for (var i = 0; i < alunos.length; i++) {
+    if (nome == alunos[i]){
+      print('$i pessoas na frente');
+    }
+  }
 }
